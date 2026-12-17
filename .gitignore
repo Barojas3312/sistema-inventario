@@ -1,0 +1,22 @@
+# Python 
+__pycache__
+
+# entorno venv 
+.venv/
+
+# carpeta respaldos
+respaldos/*
+!respaldos/.gitkeep
+
+# base de datos
+*.db
+*.sqlite3
+*.sqlite
+*.sqlite3-journal
+*.sqlite-journal
+*.db-journal
+*.db-shm
+*.db-wal
+
+# editor
+.vscode/

@@ -17,6 +17,7 @@ respaldos/*
 *.db-journal
 *.db-shm
 *.db-wal
+*.sqbpro
 
 # editor
 .vscode/

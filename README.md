@@ -2,7 +2,7 @@
 _Con el objetivo de dejar de memorizar precios y datos sobre productos en específico se realiza este software sencillo en Python con uso de FastAPI, SQLite y una página web para celular y PC._
 
 ## Estado
-__En desarrollo, Etapa 0__.
+__En desarrollo, Etapa 1__.
 
 ## Requisitos de Uso
 __Python 3.14.6__

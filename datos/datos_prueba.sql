@@ -1,0 +1,53 @@
+INSERT INTO productos (nombre, precio_centavos, tipo_venta) VALUES
+	('tortillas de maiz 0.5kg', 1500, 'pieza'),
+	('coca 2.5L', 3500, 'pieza'),
+	('coca 1.5L', 2500, 'pieza'),
+	('paketaxo amarillo', 2500, 'pieza'),
+	('doritos dinamita', 2200, 'pieza'),
+	('mayonesa 390g', 5000, 'pieza'),
+	('huevos', 350, 'pieza'),
+	('salchichas', 500, 'pieza'),
+	('tostitos verdes', 2200, 'pieza'),
+	('chicles trident azules', 400, 'pieza'),
+	('bolsita de dulces', 500, 'pieza'),
+	('bigmix chica morada', 1000, 'pieza'),
+	('queso fresco', 14000, 'kilo'),
+	('queso oreado', 14000, 'kilo'),
+	('queso chihuahua', 18000, 'kilo');
+
+
+INSERT INTO apodos(id_pertenece, apodo) VALUES
+	(1, 'tortillas'),
+	(2, 'coca'),
+	(3, 'coca'),
+	(4, 'sabritas'),
+	(4, 'paketaxo'),
+	(5, 'doritos'),
+	(5, 'sabritas'),
+	(5, 'dinamita'),
+	(5, 'flaming'),
+	(6, 'mayonesa'),
+	(7, 'huevos'),
+	(7, 'blanquillos'),
+	(8, 'salchichas'),
+	(9, 'sabritas'),
+	(9, 'tostitos'),
+	(10, 'chicles'),
+	(10, 'trident'),
+	(10, 'menta'),
+	(11, 'gomitas'),
+	(11, 'cinco pesos'),
+	(11, '5 pesos'),
+	(11, 'dulces'),
+	(12, 'bigmix'),
+	(12, 'sabritas'),
+	(12, 'flaming'),
+	(13, 'queso'),
+	(14, 'queso'),
+	(15, 'queso'),
+	(15, 'quesadillas'),
+	(15, 'rayado'),
+	(15, 'amarillo');
+
+INSERT INTO productos (nombre, precio_centavos, tipo_venta) VALUES
+	('cigarro marshall', 400, 'pieza');

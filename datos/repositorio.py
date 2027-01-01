@@ -37,9 +37,6 @@ class ProductoRepositorio:
             return productos
 
 
-
-
-
     def agregar_apodo(self, producto_id, apodo):
          """Agrega un apodo y devuelve su id de la tabla apodos"""
          cur = self.conexion.execute(
